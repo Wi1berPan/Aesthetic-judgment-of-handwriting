@@ -1,0 +1,11 @@
+__pycache__/
+*.log
+*.pth          # 训练好的模型文件（体积大，建议单独备份）
+*.zip          # 压缩包
+datasets/      # 数据集目录（若已上传可删除这行）
+test_results/  # 测试结果目录
+qwen_test_datasets/  # 你之前的测试数据集目录
+.env
+.idea/
+.vscode/
+*.ipynb_checkpoints/
